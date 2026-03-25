@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- tepadagi kichik div -->
+    <div class="w-full h-[40px] bg-[#F3F5F7] flex justify-center aligan-items-center gap-[12px] p-2">
+        <img class="w-5 h-5 mt-[1px]" src="./assets/ticket-percent.png" alt="">
+        <h4 class="font-[600] text-[14px]">30% off storewide — Limited time!</h4>
+        <a class="font-[600] text-[14px] text-[#377DFF]">Shop Now -></a>
+    </div>
+    <!-- header -->
+    <header class="w-fell h-[60px] flex justify-evenly aligan-items-center p-5">
+        <img class="w-[155px] h-[54px] mt-[-10px]" src="./assets/Logo.png" alt="">
+        <ul class="flex gap-[40px] font-[600] text-gray-500">
+            <li class="text-black font-[700]">Home</li>
+            <li>Shop</li>
+            <li>Product</li>
+            <li>Contact Us</li>
+        </ul>
+        <div>
+            <img src="./assets/Icons.png" alt="">
+        </div>
+    </header>
+    <!-- page header -->
+    <div class="flex justify-center items-center p-5">
+        <img src="./assets/Page Header.png" alt="">
+    </div>
+    <!-- main product cards -->
+    <main class="flex justify-center items-center gap-6">
+        <!-- left -->
+        <div class="w-[262px] h-[582px] flex flex-col gap-[52px] mt-[-200px]">
+            <div>
+                <img src="" alt="">
+                <h2 class="font-[600] text-[20px] gap-[8px]">Filter</h2>
+            </div>
+            <div>
+                <h1 class="font-[600] text-[16px]">Categories</h1>
+                <div class="flex flex-col gap-[16px]">
+                    <a href="">
+                        <h6 class="font-[600] text-[14px] text-[#807E7E]">All rooms</h6>
+                        <h6 class="font-[600] text-[14px] text-[#807E7E]">Living Room</h6>
+                        <h6 class="font-[600] text-[14px] text-[#807E7E]">Bedroom</h6>
+                        <h6 class="font-[600] text-[14px] text-[#807E7E]">Kitchen</h6>
+                        <h6 class="font-[600] text-[14px] text-[#807E7E]">Bathroom</h6>
+                        <h6 class="font-[600] text-[14px] text-[#807E7E]">Dinning</h6>
+                        <h6 class="font-[600] text-[14px] text-[#807E7E]">Outdoor</h6>
+                    </a>
+                </div>
+            </div>
+            <div class="gap-[8px]">
+                <h1 class="font-[600] text-[16px]">Price</h1>
+                <ul>
+                    <li class="flex justify-between items-center text-gray-600">
+                        <span>All Price</span>
+                        <input type="checkbox" class="w-5 h-5 border-gray-400 rounded">
+                    </li>
+
+                    <li class="flex justify-between items-center">
+                        <span>$0.00 - 99.99</span>
+                        <input type="checkbox" checked class="w-5 h-5 accent-black">
+                    </li>
+
+                    <li class="flex justify-between items-center text-gray-600">
+                        <span>$100.00 - 199.99</span>
+                        <input type="checkbox" class="w-5 h-5 border-gray-400 rounded">
+                    </li>
+
+                    <li class="flex justify-between items-center text-gray-600">
+                        <span>$200.00 - 299.99</span>
+                        <input type="checkbox" class="w-5 h-5 border-gray-400 rounded">
+                    </li>
+
+                    <li class="flex justify-between items-center text-gray-600">
+                        <span>$300.00 - 399.99</span>
+                        <input type="checkbox" class="w-5 h-5 border-gray-400 rounded">
+                    </li>
+
+                    <li class="flex justify-between items-center text-gray-600">
+                        <span>$400.00+</span>
+                        <input type="checkbox" class="w-5 h-5 border-gray-400 rounded">
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+        </div>
+        <!-- right -->
+        <div class="w-[834px] h-auto gap-[40px]">
+            <div class="w-[843px] h-[450x] flex justify-between">
+                <h1 class="font-[600] text-[23px]">Living Room</h1>
+                <input class="w-[250px] h-10 rounded-[10px] border-1 border-[#537D5D] shadow-xl/30 shadow-[#40513B] mb-4"
+                    type="search" placeholder="Search..." id="search">
+                <div class="flex">
+                    <button class="w-[46px] h-[40px] "><img
+                            src="./assets/dialogs_24dp_314D1C_FILL0_wght400_GRAD0_opsz24.png" alt="pic"></button>
+                    <button class="w-[46px] h-[40px] "><img
+                            src="./assets/dialogs_24dp_314D1C_FILL0_wght400_GRAD0_opsz24.png" alt="pic"></button>
+                    <button class="w-[46px] h-[40px] "><img
+                            src="./assets/dialogs_24dp_314D1C_FILL0_wght400_GRAD0_opsz24.png" alt="pic"></button>
+                    <button class="w-[46px] h-[40px] "><img
+                            src="./assets/dialogs_24dp_314D1C_FILL0_wght400_GRAD0_opsz24.png" alt="pic"></button>
+                </div>
+            </div>
+            <div class="w-[843px] h-screen" id="product-container">
+                <div class="grid grid-cols-3 gap-4">
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="./index.js"></script>
+</body>
+
+</html>
